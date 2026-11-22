@@ -58,5 +58,11 @@
     "keterangan": "Pembelian 1 lampu LED 11 watt (KK007)",
     "pemasukan": 0,
     "pengeluaran": 25000
+  },
+  {
+    "tanggal": "2026-11-22",
+    "keterangan": "Terima setoran iuran RT, Dawis 1: Rp 760.000 dan Dawis 2: Rp 608.000. Total Rp 1.368.000 (KM004)",
+    "pemasukan": 1368000,
+    "pengeluaran": 0
   }
 ]
