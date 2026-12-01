@@ -68,7 +68,7 @@
   {
     "tanggal": "2026-12-01",
     "keterangan": "Bulanan ke RW Rp225.000, PHBN Rp 250.000, Kematian Rp 250.000. Total Rp 725.000. Pembayaran bulan Desember 2026 (KK008)",
-    "pemasukan": 725000,
-    "pengeluaran": 0
+    "pemasukan": 0,
+    "pengeluaran": 725000
   }
 ]
