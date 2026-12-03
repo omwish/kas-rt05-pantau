@@ -70,5 +70,11 @@
     "keterangan": "Bulanan ke RW Rp225.000, PHBN Rp 250.000, Kematian Rp 250.000. Total Rp 725.000. Pembayaran bulan Desember 2026 (KK008)",
     "pemasukan": 0,
     "pengeluaran": 725000
+  },
+  {
+    "tanggal": "2026-12-03",
+    "keterangan": "Pembelian 2 pcs lampu LED Economat Vista 40 watt (KK009)",
+    "pemasukan": 0,
+    "pengeluaran": 157000
   }
 ]
